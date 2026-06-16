@@ -1,0 +1,12 @@
+# Python Virtual Environment
+ml-env/
+__pycache__/
+
+# Datasets and Spark Output
+clickstream_data.csv
+processed_clickstream/
+data-pipeline/*.csv
+
+# macOS hidden files
+.DS_Store
+
